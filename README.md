@@ -1,1 +1,3 @@
-# shenmi
+周期清除电量和性能-AxManager插件
+适用于Xiaomi/Redmi设备
+利用此模块解除锁帧
